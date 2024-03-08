@@ -6,4 +6,4 @@ pimylifeup.com
 stacksoverflow.com
 grafana.com
 rapidapi.com
-[linuxcapable.com (install nvm)](linuxcapable.com/how-to-install-node-js-on-debian-linux/)
+[linuxcapable.com](linuxcapable.com/how-to-install-node-js-on-debian-linux/)
